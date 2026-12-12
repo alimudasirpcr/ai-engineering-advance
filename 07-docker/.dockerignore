@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+snapshots/
+*.log
+answer_results.json
+symptoms-sample-5pages.pdf
